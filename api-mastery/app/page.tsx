@@ -45,7 +45,7 @@ export default function Home() {
         <div className="mb-10">
 
           <h1 className="text-5xl font-bold text-gray-900">
-            Diet & Nutrition
+            Diet & Nutrition For Nathan
           </h1>
 
           <p className="text-gray-600 mt-3 text-lg">
